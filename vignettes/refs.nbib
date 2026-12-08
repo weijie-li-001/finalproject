@@ -1,0 +1,208 @@
+PMID- 28139345
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20180319
+LR  - 20260127
+IS  - 1873-460X (Electronic)
+IS  - 1056-8727 (Print)
+IS  - 1056-8727 (Linking)
+VI  - 31
+IP  - 4
+DP  - 2017 Apr
+TI  - Effect of different methods of accounting for antihypertensive treatment when 
+      assessing the relationship between diabetes or obesity and systolic blood 
+      pressure.
+PG  - 693-699
+LID - S1056-8727(16)30782-6 [pii]
+LID - 10.1016/j.jdiacomp.2016.12.013 [doi]
+AB  - BACKGROUND: Underlying blood pressure is that observed in the absence of 
+      antihypertensive treatment or, among those treated, the estimate of that which 
+      would be observed without treatment. This study aims to examine the relationships 
+      between diabetes or obesity and underlying systolic blood pressure adjusted for 
+      antihypertensive treatment by several methods. METHODS: Data from two population 
+      studies were analyzed-an American Indian community in Arizona and the National 
+      Health and Nutrition Examination Surveys. Antihypertensive treatment was 
+      accounted for using: no adjustment; antihypertensive use as a covariate; blood 
+      pressure dichotomized into normotension and hypertension; addition of a fixed 
+      treatment effect; non-parametric algorithm; and censored normal regression. 
+      RESULTS: The magnitude of association at each time point differed by adjustment 
+      method particularly where there was a difference in prevalence of 
+      antihypertensive use between people with and without diabetes or obesity. The 
+      common methods of ignoring antihypertensive treatment or including it as a 
+      covariate in a regression model underestimated the effects of diabetes and 
+      obesity on underlying blood pressure, compared to the recommended method of the 
+      censored normal regression. CONCLUSION: Proper accounting for antihypertensive 
+      treatment is needed in interpreting variables that affect blood pressure.
+CI  - Published by Elsevier Inc.
+FAU - Tanamas, Stephanie K
+AU  - Tanamas SK
+AD  - National Institute of Diabetes and Digestive and Kidney Diseases, Phoenix, AZ. 
+      Electronic address: stephanie.tanamas@nih.gov.
+FAU - Hanson, Robert L
+AU  - Hanson RL
+AD  - National Institute of Diabetes and Digestive and Kidney Diseases, Phoenix, AZ. 
+      Electronic address: rhanson@phx.niddk.nih.gov.
+FAU - Nelson, Robert G
+AU  - Nelson RG
+AD  - National Institute of Diabetes and Digestive and Kidney Diseases, Phoenix, AZ. 
+      Electronic address: rnelson@phx.niddk.nih.gov.
+FAU - Knowler, William C
+AU  - Knowler WC
+AD  - National Institute of Diabetes and Digestive and Kidney Diseases, Phoenix, AZ. 
+      Electronic address: wknowler@phx.niddk.nih.gov.
+LA  - eng
+GR  - Z01 DK069000/ImNIH/Intramural NIH HHS/United States
+PT  - Comparative Study
+PT  - Journal Article
+DEP - 20170120
+PL  - United States
+TA  - J Diabetes Complications
+JT  - Journal of diabetes and its complications
+JID - 9204583
+RN  - 0 (Antihypertensive Agents)
+SB  - IM
+MH  - Adult
+MH  - Aged
+MH  - Antihypertensive Agents/*therapeutic use
+MH  - Arizona/epidemiology
+MH  - Blood Pressure/drug effects
+MH  - Body Mass Index
+MH  - Cross-Sectional Studies
+MH  - *Diabetes Complications/ethnology
+MH  - Diabetic Angiopathies/complications/*drug therapy/epidemiology/ethnology
+MH  - Female
+MH  - Humans
+MH  - Hypertension/complications/*drug therapy/epidemiology/ethnology
+MH  - Indians, North American
+MH  - Longitudinal Studies
+MH  - Male
+MH  - Middle Aged
+MH  - Minority Health
+MH  - *Models, Statistical
+MH  - Nutrition Surveys
+MH  - Obesity/*complications/ethnology
+MH  - Risk Factors
+MH  - Sex Factors
+MH  - United States/epidemiology
+PMC - PMC7293873
+MID - NIHMS1588017
+OTO - NOTNLM
+OT  - Antihypertensive treatment
+OT  - Blood pressure
+OT  - Diabetes
+OT  - Obesity
+OT  - Treatment effect
+COIS- COMPETING INTERESTS The authors declare that they have no competing interests.
+EDAT- 2017/02/01 06:00
+MHDA- 2018/03/20 06:00
+PMCR- 2020/06/14
+CRDT- 2017/02/01 06:00
+PHST- 2016/10/31 00:00 [received]
+PHST- 2016/12/07 00:00 [revised]
+PHST- 2016/12/13 00:00 [accepted]
+PHST- 2017/02/01 06:00 [pubmed]
+PHST- 2018/03/20 06:00 [medline]
+PHST- 2017/02/01 06:00 [entrez]
+PHST- 2020/06/14 00:00 [pmc-release]
+AID - S1056-8727(16)30782-6 [pii]
+AID - 10.1016/j.jdiacomp.2016.12.013 [doi]
+PST - ppublish
+SO  - J Diabetes Complications. 2017 Apr;31(4):693-699. doi: 
+      10.1016/j.jdiacomp.2016.12.013. Epub 2017 Jan 20.
+
+PMID- 30048426
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20181026
+LR  - 20260127
+IS  - 1545-8636 (Electronic)
+IS  - 1546-0738 (Print)
+IS  - 1545-8636 (Linking)
+VI  - 67
+IP  - 10
+DP  - 2018 Jul 27
+TI  - Surveillance for Foodborne Disease Outbreaks - United States, 2009-2015.
+PG  - 1-11
+LID - 10.15585/mmwr.ss6710a1 [doi]
+AB  - PROBLEM/CONDITION: Known foodborne disease agents are estimated to cause 
+      approximately 9.4 million illnesses each year in the United States. Although only 
+      a small subset of illnesses are associated with recognized outbreaks, data from 
+      outbreak investigations provide insight into the foods and pathogens that cause 
+      illnesses and the settings and conditions in which they occur. REPORTING PERIOD: 
+      2009-2015 DESCRIPTION OF SYSTEM: The Foodborne Disease Outbreak Surveillance 
+      System (FDOSS) collects data on foodborne disease outbreaks, which are defined as 
+      the occurrence of two or more cases of a similar illness resulting from the 
+      ingestion of a common food. Since the early 1960s, foodborne outbreaks have been 
+      reported voluntarily to CDC by state, local, and territorial health departments 
+      using a standard form. Beginning in 2009, FDOSS reporting was made through the 
+      National Outbreak Reporting System, a web-based platform launched that year. 
+      RESULTS: During 2009-2015, FDOSS received reports of 5,760 outbreaks that 
+      resulted in 100,939 illnesses, 5,699 hospitalizations, and 145 deaths. All 50 
+      states, the District of Columbia, Puerto Rico, and CDC reported outbreaks. Among 
+      2,953 outbreaks with a single confirmed etiology, norovirus was the most common 
+      cause of outbreaks (1,130 outbreaks [38%]) and outbreak-associated illnesses 
+      (27,623 illnesses [41%]), followed by Salmonella with 896 outbreaks (30%) and 
+      23,662 illnesses (35%). Outbreaks caused by Listeria, Salmonella, and Shiga 
+      toxin-producing Escherichia coli (STEC) were responsible for 82% of all 
+      hospitalizations and 82% of deaths reported. Among 1,281 outbreaks in which the 
+      food reported could be classified into a single food category, fish were the most 
+      commonly implicated category (222 outbreaks [17%]), followed by dairy (136 [11%]) 
+      and chicken (123 [10%]). The food categories responsible for the most 
+      outbreak-associated illnesses were chicken (3,114 illnesses [12%]), pork (2,670 
+      [10%]), and seeded vegetables (2,572 [10%]). Multistate outbreaks comprised only 
+      3% of all outbreaks reported but accounted for 11% of illnesses, 34% of 
+      hospitalizations, and 54% of deaths. INTERPRETATION: Foodborne disease outbreaks 
+      provide information about the pathogens and foods responsible for illness. 
+      Norovirus remains the leading cause of foodborne disease outbreaks, highlighting 
+      the continued need for food safety improvements targeting worker health and 
+      hygiene in food service settings. Outbreaks caused by Listeria, Salmonella, and 
+      STEC are important targets for public health intervention efforts, and improving 
+      the safety of chicken, pork, and seeded vegetables should be a priority. PUBLIC 
+      HEALTH ACTION: The causes of foodborne illness should continue to be tracked and 
+      analyzed to inform disease prevention policies and initiatives. Strengthening the 
+      capacity of state and local health departments to investigate and report 
+      outbreaks will assist with these efforts through identification of the foods, 
+      etiologies, and settings linked to these outbreaks.
+FAU - Dewey-Mattia, Daniel
+AU  - Dewey-Mattia D
+AD  - National Center for Emerging and Zoonotic Infectious Diseases, CDC.
+FAU - Manikonda, Karunya
+AU  - Manikonda K
+AD  - National Center for Emerging and Zoonotic Infectious Diseases, CDC.
+FAU - Hall, Aron J
+AU  - Hall AJ
+AD  - National Center for Immunization and Respiratory Diseases, CDC.
+FAU - Wise, Matthew E
+AU  - Wise ME
+AD  - National Center for Emerging and Zoonotic Infectious Diseases, CDC.
+FAU - Crowe, Samuel J
+AU  - Crowe SJ
+AD  - National Center for Emerging and Zoonotic Infectious Diseases, CDC.
+LA  - eng
+PT  - Journal Article
+DEP - 20180727
+PL  - United States
+TA  - MMWR Surveill Summ
+JT  - Morbidity and mortality weekly report. Surveillance summaries (Washington, D.C. : 
+      2002)
+JID - 101142015
+SB  - IM
+MH  - Disease Outbreaks/*statistics & numerical data
+MH  - Foodborne Diseases/*epidemiology
+MH  - Humans
+MH  - *Population Surveillance
+MH  - United States/epidemiology
+PMC - PMC6061962
+COIS- No conflicts of interest were reported.
+EDAT- 2018/07/27 06:00
+MHDA- 2018/10/27 06:00
+PMCR- 2018/07/27
+CRDT- 2018/07/27 06:00
+PHST- 2018/07/27 06:00 [entrez]
+PHST- 2018/07/27 06:00 [pubmed]
+PHST- 2018/10/27 06:00 [medline]
+PHST- 2018/07/27 00:00 [pmc-release]
+AID - ss6710a1 [pii]
+AID - 10.15585/mmwr.ss6710a1 [doi]
+PST - epublish
+SO  - MMWR Surveill Summ. 2018 Jul 27;67(10):1-11. doi: 10.15585/mmwr.ss6710a1.
