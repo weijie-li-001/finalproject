@@ -6,12 +6,20 @@ Authors@R:
            family = "Li",
            role = c("aut", "cre"),
            email = "weiji_li@hsph.harvard.edu")
-Description: This package is developed for the BST260 final project.
-    It will present reproducible analyses of two public health datasets.
-    The analyses will document data sources, statistical methods,
-    findings, and limitations.
+Description: This package contains two reproducible analyses for the BST260 final project. 
+    The first examines the association between body mass index and systolic blood pressure 
+    among adults in the NHANES teaching dataset. The second compares the mean number of illnesses
+    per foodborne outbreak across settings using reports from the CDC.
 Depends: R (>= 4.5.0)
-Suggests: knitr, testthat, rmarkdown, pkgdown
+Suggests:
+    knitr,
+    testthat,
+    rmarkdown,
+    pkgdown,
+    quarto,
+    dplyr,
+    ggplot2,
+    NHANES
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8

@@ -2,10 +2,10 @@ pandoc: '3.10'
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
-  instructions: instructions.html
+  analysis1: analysis1.html
+  analysis2: analysis2.html
   proposal: proposal.html
-  stubs: stubs.html
-last_built: 2026-12-08T17:39Z
+last_built: 2026-12-19T04:19Z
 urls:
   reference: https://weijie-li-001.github.io/finalproject/reference
   article: https://weijie-li-001.github.io/finalproject/articles
